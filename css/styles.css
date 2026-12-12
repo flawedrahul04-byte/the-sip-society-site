@@ -3307,3 +3307,19 @@ textarea {
     transform: none;
   }
 }
+
+/* ---------- Mobile hero declutter (Rahul, 12 Dec): one line of place,
+   one short sentence, one button. The rest appears from tablet up. ---------- */
+@media (max-width: 47.99rem) {
+  .hero-kicker-extra,
+  .hero-subtitle-more,
+  .hero-sub-links,
+  .hero-meta-line {
+    display: none;
+  }
+
+  .hero-subtitle {
+    max-inline-size: 26rem;
+    margin-inline: auto;
+  }
+}
