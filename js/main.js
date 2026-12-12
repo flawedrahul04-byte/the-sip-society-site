@@ -130,15 +130,6 @@
     });
   }
 
-  const marqueeBar = document.querySelector('.marquee-bar');
-  const marqueeToggle = document.getElementById('marquee-toggle');
-  if (marqueeBar && marqueeToggle) {
-    marqueeToggle.addEventListener('click', () => {
-      const paused = marqueeBar.classList.toggle('is-paused');
-      marqueeToggle.textContent = paused ? 'Play Ticker' : 'Pause Ticker';
-    });
-  }
-
   // ---------------------------------------------------------------------------
   // 2B. Scroll-Triggered 3D Vessel & Brass Motif Fallback (no view() support)
   // ---------------------------------------------------------------------------
