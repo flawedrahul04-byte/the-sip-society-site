@@ -1,0 +1,7 @@
+# robots.txt for The Sip Society
+# TODO: Replace https://TODO-YOUR-DOMAIN.com with the confirmed canonical domain
+
+User-agent: *
+Allow: /
+
+Sitemap: https://TODO-YOUR-DOMAIN.com/sitemap.xml
