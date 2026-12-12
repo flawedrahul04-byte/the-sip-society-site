@@ -3321,5 +3321,109 @@ textarea {
   .hero-subtitle {
     max-inline-size: 26rem;
     margin-inline: auto;
+    font-size: 0.95rem;
+  }
+
+  /* ----- Phone design pass (Rahul, 12 Dec): calmer type, more air.
+     Desktop keeps its own scale; everything here applies under 48rem. ----- */
+  h1 {
+    font-size: 2.05rem;
+    line-height: 1.14;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+
+  h3 {
+    font-size: 1.16rem;
+    line-height: 1.3;
+  }
+
+  .eyebrow {
+    font-size: 0.62rem;
+    letter-spacing: 0.24em;
+    margin-block-end: 0.9rem;
+  }
+
+  .lead {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .hero-headline-upper {
+    font-size: 1.8rem;
+  }
+
+  .hero-kicker-title {
+    font-size: 0.68rem;
+  }
+
+  .page-banner {
+    padding-block: 3.75rem;
+  }
+
+  .page-banner .lead {
+    font-size: 0.95rem;
+  }
+
+  .menu-group-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .menu-accordion summary,
+  details summary {
+    font-size: 1.08rem;
+  }
+
+  .rewards-hero h1 {
+    font-size: 2.1rem;
+  }
+
+  .section-header {
+    margin-block-end: 2.5rem;
+  }
+
+  .card-body p,
+  .editorial-card p,
+  figcaption p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  .editorial-grid,
+  .gallery-grid {
+    gap: 2.5rem 1.25rem;
+  }
+
+  .btn {
+    font-size: 0.78rem;
+    padding-block: 0.85rem;
+  }
+
+  .marquee-card {
+    inline-size: 15.5rem;
+  }
+
+  .token-card,
+  .claim-card,
+  .glass-panel {
+    padding: 1.5rem 1.35rem;
+  }
+
+  .menu-legend {
+    gap: 0.65rem 1.1rem;
+    font-size: 0.7rem;
+  }
+
+  /* On phones the tag names speak for themselves; drop the wrapping
+     explanations so the legend stays one tidy cluster. */
+  .menu-legend span {
+    font-size: 0;
+  }
+
+  .menu-legend span .menu-tag {
+    font-size: 0.7rem;
   }
 }
