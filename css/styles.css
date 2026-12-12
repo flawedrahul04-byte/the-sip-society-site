@@ -3399,3 +3399,89 @@ textarea {
     font-size: 0.7rem;
   }
 }
+
+
+/* ---------- Mobile nav: modern bottom sheet (Rahul, 12 Dec) ----------
+   On phones the menu rises from the bottom as a rounded glass sheet:
+   grab handle, roomy rows with hairline dividers, gold Reserve pill. */
+.site-header:not(.is-wide) .site-menu {
+  inset: auto 0 0 0;
+  inline-size: 100%;
+  max-inline-size: none;
+  max-block-size: min(34rem, 86dvh);
+  margin: 0;
+  padding: 0.9rem 1.4rem calc(1.5rem + env(safe-area-inset-bottom, 0px));
+  border: 0;
+  border-start-start-radius: 1.5rem;
+  border-start-end-radius: 1.5rem;
+  background: linear-gradient(180deg, rgb(14 44 90 / 0.97) 0%, rgb(8 36 83 / 0.99) 100%);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 -20px 60px rgb(0 0 0 / 0.55);
+}
+
+.site-header:not(.is-wide) .site-menu::backdrop {
+  background: rgb(2 10 18 / 0.55);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+
+.site-header:not(.is-wide) .site-menu li:first-child::before {
+  content: "";
+  display: block;
+  inline-size: 2.5rem;
+  block-size: 0.25rem;
+  margin: 0.2rem auto 0.95rem;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 0.2);
+}
+
+.site-header:not(.is-wide) .site-menu li + li:not(:last-child) {
+  border-block-start: 1px solid rgb(255 255 255 / 0.08);
+}
+
+.site-header:not(.is-wide) .site-menu a {
+  min-block-size: 3.1rem;
+  padding: 0.65rem 0.4rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  color: var(--ink-light);
+}
+
+.site-header:not(.is-wide) .site-menu a[aria-current="page"]::after {
+  inset-inline: 0.4rem;
+  inset-block-end: 0.45rem;
+}
+
+.site-header:not(.is-wide) .site-menu .nav-cta {
+  margin-block-start: 1.05rem;
+  min-block-size: 3.2rem;
+  justify-content: center;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--brass-bright) 0%, var(--brass) 100%);
+  color: var(--navy-deep);
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+
+.site-header:not(.is-wide) .site-menu .nav-cta:hover {
+  background: var(--white);
+  color: var(--navy-deep);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-header:not(.is-wide) .site-menu[popover] {
+    translate: 0 1.75rem;
+  }
+
+  .site-header:not(.is-wide) .site-menu[popover]:is(:popover-open, .\:popover-open) {
+    translate: 0 0;
+  }
+
+  @starting-style {
+    .site-header:not(.is-wide) .site-menu[popover]:is(:popover-open, .\:popover-open) {
+      translate: 0 1.75rem;
+    }
+  }
+}
