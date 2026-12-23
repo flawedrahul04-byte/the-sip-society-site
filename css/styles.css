@@ -3485,3 +3485,31 @@ textarea {
     }
   }
 }
+
+/* ---------- Hero Menu pill (client, 23 Dec): on phones the Menu button
+   sits below the Take me pill in the same font, not in the corner. ---------- */
+.hero-menu-pill {
+  display: none;
+  border-radius: 999px;
+  margin-block-start: -0.35rem;
+  padding: 0.8rem clamp(1.45rem, 4vw, 2.4rem);
+  min-inline-size: 11rem;
+  background-color: transparent;
+  border: 1px solid rgb(255 255 255 / 0.55);
+  color: var(--white);
+}
+
+.hero-menu-pill:hover {
+  border-color: var(--brass-bright);
+  color: var(--brass-bright);
+}
+
+@media (max-width: 47.99rem) {
+  .hero-menu-pill {
+    display: inline-flex;
+  }
+
+  body:has(.hero-menu-pill) .site-header .menu-button {
+    display: none;
+  }
+}
