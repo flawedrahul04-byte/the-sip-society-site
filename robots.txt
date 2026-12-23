@@ -1,7 +1,7 @@
 # robots.txt for The Sip Society
-# TODO: Replace https://thsipsociety.com with the confirmed canonical domain
+# TODO: Replace https://thesipsociety.in with the confirmed canonical domain
 
 User-agent: *
 Allow: /
 
-Sitemap: https://thsipsociety.com/sitemap.xml
+Sitemap: https://thesipsociety.in/sitemap.xml
